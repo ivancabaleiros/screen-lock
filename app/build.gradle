@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.screenlock'
+    namespace 'com.tellmeaproblem.screenlock'
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.example.screenlock"
+        applicationId "com.tellmeaproblem.screenlock"
         minSdk 21
         targetSdk 35
         versionCode 3

@@ -1,4 +1,4 @@
-package com.example.screenlock;
+package com.tellmeaproblem.screenlock;
 
 import android.app.Activity;
 import android.content.ComponentName;

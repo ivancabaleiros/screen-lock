@@ -1,5 +1,5 @@
 # Plantilla de metadatos para fdroiddata.
-# Copia este archivo a fdroiddata/metadata/com.example.screenlock.yml
+# Copia este archivo a fdroiddata/metadata/com.tellmeaproblem.screenlock.yml
 # y rellena las URLs y el commit del tag antes de abrir el Merge Request.
 #
 # Si cambias el applicationId en app/build.gradle, renombra también este archivo

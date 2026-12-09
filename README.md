@@ -50,7 +50,7 @@ Apache-2.0. Ver [LICENSE](LICENSE).
 
 1. Sube este proyecto a un repositorio público (GitHub/GitLab) y crea un tag
    (p. ej. `v1.2`).
-2. Copia `f-droid/com.example.screenlock.yml` a un fork de
+2. Copia `f-droid/com.tellmeaproblem.screenlock.yml` a un fork de
    [fdroiddata](https://gitlab.com/fdroid/fdroiddata) en `metadata/` y rellena
    `SourceCode`, `Repo`, `IssueTracker` y el `commit` del tag.
 3. Abre un Merge Request. F-Droid compilará y firmará la app con su clave.
@@ -58,6 +58,6 @@ Apache-2.0. Ver [LICENSE](LICENSE).
 
 Notas:
 
-- El `applicationId` actual es `com.example.screenlock`. Antes de publicar,
-  cámbialo por uno de tu dominio (no debe coincidir con apps existentes).
+- El `applicationId` es `com.tellmeaproblem.screenlock`, basado en el dominio
+  `tellmeaproblem.com`.
 - El repositorio **no** debe contener APK/AAB precompilados ni keystores.
