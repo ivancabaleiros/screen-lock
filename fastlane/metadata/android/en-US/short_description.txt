@@ -1,0 +1,1 @@
+Lock the screen with one tap while keeping fingerprint and face unlock.

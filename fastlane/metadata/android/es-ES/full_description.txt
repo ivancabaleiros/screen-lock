@@ -1,0 +1,14 @@
+Screen Lock apaga la pantalla al abrir la app, igual que pulsar el botón de encendido. Como usa la acción de accesibilidad de Android para bloquear la pantalla (y no la API de administrador del dispositivo), puedes seguir desbloqueando con huella o reconocimiento facial.
+
+Características:
+- Bloqueo de pantalla con un toque.
+- La huella y el rostro siguen funcionando al desbloquear.
+- Sin permiso de red y sin recopilar datos.
+- App mínima (sin librerías) y código abierto (Apache-2.0).
+
+Configuración:
+1. Abre la app y pulsa "Abrir ajustes de accesibilidad".
+2. Activa el servicio de accesibilidad Screen Lock.
+3. Abre la app cuando quieras bloquear la pantalla.
+
+La app se cierra sola tras bloquear. Android vuelve a conectar el servicio de accesibilidad cuando hace falta.

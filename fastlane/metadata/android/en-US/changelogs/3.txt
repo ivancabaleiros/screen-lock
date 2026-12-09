@@ -1,0 +1,1 @@
+Initial release: lock the screen from the app while keeping biometric unlock.

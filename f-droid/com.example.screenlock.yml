@@ -1,0 +1,32 @@
+# Plantilla de metadatos para fdroiddata.
+# Copia este archivo a fdroiddata/metadata/com.example.screenlock.yml
+# y rellena las URLs y el commit del tag antes de abrir el Merge Request.
+#
+# Si cambias el applicationId en app/build.gradle, renombra también este archivo
+# y el campo correspondiente en fdroiddata.
+
+Categories:
+  - System
+
+License: Apache-2.0
+
+SourceCode: https://github.com/ivancabaleiros/screen-lock
+IssueTracker: https://github.com/ivancabaleiros/screen-lock/issues
+Changelog: https://github.com/ivancabaleiros/screen-lock/releases
+
+AutoName: Screen Lock
+
+RepoType: git
+Repo: https://github.com/ivancabaleiros/screen-lock.git
+
+Builds:
+  - versionName: '1.2'
+    versionCode: 3
+    commit: v1.2
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.2'
+CurrentVersionCode: 3

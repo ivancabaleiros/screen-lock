@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Lock</string>
+    <string name="explain">Screen Lock apaga la pantalla igual que el botón de encendido, por lo que la huella o el rostro siguen funcionando al desbloquear.</string>
+    <string name="enable">Abrir ajustes de accesibilidad</string>
+    <string name="status_off">Servicio desactivado.\nActívalo en Ajustes → Accesibilidad → Screen Lock.</string>
+    <string name="status_on">Servicio activo. Bloqueando…</string>
+    <string name="accessibility_desc">Permite a Screen Lock apagar la pantalla como si pulsaras el botón de encendido, manteniendo la huella y el rostro.</string>
+    <string name="enable_first">Activa primero el servicio de accesibilidad</string>
+    <string name="manual">Ajustes → Accesibilidad → Screen Lock → Activar</string>
+    <string name="not_ready">El servicio aún no está listo, intenta de nuevo</string>
+</resources>

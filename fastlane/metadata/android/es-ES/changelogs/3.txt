@@ -1,0 +1,1 @@
+Primera versión: bloquea la pantalla desde la app manteniendo el desbloqueo biométrico.

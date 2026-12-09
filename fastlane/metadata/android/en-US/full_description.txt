@@ -1,0 +1,14 @@
+Screen Lock turns off the display when you open the app, exactly like pressing the power button. Because it uses the Android accessibility action to lock the screen (and not the device-administrator API), you can still unlock with fingerprint or face recognition.
+
+Features:
+- One-tap screen lock.
+- Fingerprint and face unlock keep working.
+- No network permission and no data collection.
+- Tiny app (no libraries) and open source (Apache-2.0).
+
+Setup:
+1. Open the app and tap "Open accessibility settings".
+2. Enable the Screen Lock accessibility service.
+3. Open the app whenever you want to lock the screen.
+
+The app closes itself after locking. Android automatically reconnects the accessibility service when needed.

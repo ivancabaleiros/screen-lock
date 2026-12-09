@@ -1,0 +1,1 @@
+Bloquea la pantalla con un toque manteniendo huella y rostro.
